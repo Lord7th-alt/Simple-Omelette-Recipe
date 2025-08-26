@@ -1,0 +1,112 @@
+body{
+  background-color: #f3e5d8;
+  font-family: Young-serif;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem;
+}
+
+.card{
+  background-color: #fff;
+  max-width: 700px;
+  margin: auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0,0.1);
+}
+
+.recipe-img{
+  width: 100%;
+  display: block;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+.content{
+  padding: 2rem;
+}
+
+h1{
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2{
+  margin-top: 2rem;
+  color: #854632;
+}
+
+h3{
+  color: #7b284f;
+  margin-top: 0.5rem;
+}
+
+.prep-time{
+  background-color: #fff5fa;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0.5rem;
+}
+
+/* ul{ */
+  /* list-style:none ; */
+/*  */
+/* } */
+
+ul, li{
+  margin: 0.5rem 0 1rem 1.5rem; 
+}
+
+/* ul li::before{
+  content: U+26aa;
+  color: #854632;
+  display: inline-ublock;
+  color: ;
+} */
+.bullets li::marker{
+  color:#854632
+}
+/* ol {
+  list-style-type: none;
+  counter-reset: num;
+
+}
+
+ol li{
+  counter-increment: num;
+}
+
+ol li::before{
+  content:counter(num) ". ";
+  color: #854632;
+  font-weight: bold;
+
+} */
+
+.Instructions li::marker{
+  color: #854632;
+  font-weight: bold;
+}
+.nutrition-table{
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 1rem;
+  margin-top: 1rem;
+}
+
+.nutrition-table div{
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.3rem;
+}
+
+.nutrition-table span{
+  flex-grow: 1;
+  text-align: center;
+  color: #854632;
+  font-weight: bold;
+}
